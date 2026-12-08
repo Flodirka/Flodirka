@@ -8,11 +8,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Flodirka/VoicePanel"><img src="assets/voicepanel.svg" alt="Explore VoicePanel" height="36"></a>
+  <a href="https://github.com/Flodirka/gd-view-live/releases/tag/v0.2.6"><img src="https://raw.githubusercontent.com/Flodirka/gd-view-live/main/assets/readme/download.svg" alt="Download GD View Live for Windows" height="36"></a>
   <a href="#support-my-work"><img src="assets/support.svg" alt="Support my work" height="36"></a>
 </p>
 
-## Currently building: VoicePanel
+## Currently building: GD View Live
+
+<a href="https://github.com/Flodirka/gd-view-live">
+  <img src="https://raw.githubusercontent.com/Flodirka/gd-view-live/main/assets/readme/hero.svg" alt="GD View Live. Run your stream in one place. Multichat, OBS overlays, bots and automation." width="1200">
+</a>
+
+One window for chat, overlays and stream automation. Read Twitch and YouTube chat in one list, reply to both, and send a styled chat overlay to OBS. Bots, commands, counters, quotes and Event Flow scenarios run from the same app.
+
+**Electron · JavaScript · Windows**
+
+[Download 0.2.6](https://github.com/Flodirka/gd-view-live/releases/tag/v0.2.6) · [Source](https://github.com/Flodirka/gd-view-live) · [Get started](https://github.com/Flodirka/gd-view-live#get-started)
+
+## More things I build
+
+### [VoicePanel](https://github.com/Flodirka/VoicePanel)
 
 <a href="https://github.com/Flodirka/VoicePanel">
   <img src="assets/voicepanel-hero.svg" alt="VoicePanel: local dictation, translation and voice playback for Windows" width="1200">
@@ -24,7 +38,15 @@ Speak into the app you are already using. VoicePanel combines a compact Windows 
 
 [Explore the source](https://github.com/Flodirka/VoicePanel) · [Get started](https://github.com/Flodirka/VoicePanel/blob/main/docs/getting-started.md) · [Future direction](https://github.com/Flodirka/VoicePanel/blob/main/ROADMAP.md)
 
-## More things I build
+### [DiskMaster](https://github.com/Flodirka/DiskMaster)
+
+<a href="https://github.com/Flodirka/DiskMaster">
+  <img src="https://raw.githubusercontent.com/Flodirka/DiskMaster/main/assets/readme/hero.svg" alt="DiskMaster. Know your storage. Local disks, cloud storage, and plans you choose." width="1200">
+</a>
+
+See what takes space and choose what happens next. Browse local disks and cloud storage, review cleanup candidates, and turn catalog evidence into steps you can check and run.
+
+[Download 0.2.0](https://github.com/Flodirka/DiskMaster/releases/tag/v0.2.0) · [Source](https://github.com/Flodirka/DiskMaster)
 
 ### [CV Builder Web](https://github.com/Flodirka/cv-builder-web)
 
